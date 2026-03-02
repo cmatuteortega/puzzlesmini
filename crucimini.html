@@ -1348,7 +1348,7 @@ function tryBuild(wordPool, minEach, maxTotal) {
 function generateDailyPuzzle(dateStr, overrideSeed) {
   const seed = overrideSeed || dateToSeed(dateStr);
   const rng  = mulberry32(seed);
-  const MIN_EACH = 4, MAX_TOTAL = 10, ATTEMPTS = 250;
+  const MIN_EACH = 4, MAX_TOTAL = 10, ATTEMPTS = 2500;
 
   let best = null;
   for (let i = 0; i < ATTEMPTS; i++) {
